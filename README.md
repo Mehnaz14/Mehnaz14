@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Mehnaz 👋
 
-<!--
-**Mehnaz14/Mehnaz14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Computer Science Graduate | Aspiring Data Scientist
 
-Here are some ideas to get you started:
+I'm a Computer Science and Engineering graduate interested in Data Science, Data Analytics, Machine Learning and Predictive Modelling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring data, identifying patterns and building machine learning projects to solve real-world problems.
+
+## 🎓 Education
+- B.Tech in Computer Science and Engineering
+- Siliguri Institute of Technology
+- Graduated: 2024
+
+## 🛠️ Technical Skills
+- **Programming:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, Excel
+- **Visualisation:** Power BI, Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn, Classification, Model Evaluation
+- **Tools:** Jupyter Notebook, Google Colab, Git, GitHub
+
+## 📊 Featured Projects
+- [Sentiment Analysis Using Machine Learning](https://github.com/Mehnaz14/Sentiment-Analysis-ML)
+- [Customer Churn Prediction](https://github.com/Mehnaz14/Customer-Churn-Prediction)
+- [Taxi Driver Revenue Analysis](https://github.com/Mehnaz14/taxi-driver-revenue-analysis)
+
+## 🔬 Research Interests
+- Data Analytics and Predictive Modelling
+- Big Data Analytics
+- Machine Learning
+- Statistical Data Analysis
+- Data Mining
+
+## 🌱 Currently Learning
+- Advanced Machine Learning
+- Time-Series Forecasting
+- Statistical Modelling
+
+## 📫 Connect With Me
+- GitHub: [Mehnaz14](https://github.com/Mehnaz14)
+- LinkedIn: https://www.linkedin.com/in/mehnaz-yeasmin-724848200/
+
