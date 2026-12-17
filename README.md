@@ -19,10 +19,16 @@ I enjoy exploring data, identifying patterns and building machine learning proje
 - **Tools:** Jupyter Notebook, Google Colab, Git, GitHub
 
 ## 📊 Featured Projects
-- [Sentiment Analysis Using Machine Learning](https://github.com/Mehnaz14/Sentiment-Analysis-ML)
-- [Customer Churn Prediction](https://github.com/Mehnaz14/Customer-Churn-Prediction)
-- [Taxi Driver Revenue Analysis](https://github.com/Mehnaz14/taxi-driver-revenue-analysis)
 
+### 🤖 Machine Learning & Data Science
+- [Customer Churn Prediction](https://github.com/Mehnaz14/Customer-Churn-Prediction) – Predicting customer churn using machine learning classification models.
+- [Bank Marketing Campaign Prediction](https://github.com/Mehnaz14/Bank-Marketing-Campaign-Prediction) – Predicting customer subscription responses using machine learning.
+- [Sentiment Analysis Using Machine Learning](https://github.com/Mehnaz14/Sentiment-Analysis-ML) – Analyzing text data to classify sentiment using NLP techniques.
+
+### 📈 Data Analytics & Business Intelligence
+- [Taxi Driver Revenue Analysis](https://github.com/Mehnaz14/taxi-driver-revenue-analysis) – Exploring revenue patterns through statistical analysis and hypothesis testing.
+- [Credit Card Financial Dashboard](https://github.com/Mehnaz14/Credit-Card-Financial-Dashboard) – Analyzing financial data and customer trends using SQL and Power BI.
+- [IPL 2026 Data Analysis](https://github.com/Mehnaz14/-IPL-2026-Data-Analysis) – Analyzing cricket performance and match statistics using Python and data visualization.
 ## 🔬 Research Interests
 - Data Analytics and Predictive Modelling
 - Big Data Analytics
