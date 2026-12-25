@@ -35,11 +35,16 @@ I enjoy exploring data, identifying patterns and building machine learning proje
 - Machine Learning
 - Statistical Data Analysis
 - Data Mining
-
+- Natural Language Processing
+- Information Retrieval
+- Text Classification and Text Mining
+- Statistical Data Analysis
+  
 ## 🌱 Currently Learning
 - Advanced Machine Learning
 - Time-Series Forecasting
 - Statistical Modelling
+- Information Retrieval
 
 ## 📫 Connect With Me
 - GitHub: [Mehnaz14](https://github.com/Mehnaz14)
